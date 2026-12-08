@@ -1,0 +1,40 @@
+---
+name: pallet-marketing-linkedin
+description: "Plan de marketing de Pallet en LinkedIn (founder Heber + Jorge + página, video diario, dolores) para prospección en frío; arrancó 1 dic 2026"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: ca9bb4ab-c973-45a6-8700-b01b3bf46862
+  modified: 2026-12-03T02:00:26.238Z
+---
+
+1 dic 2026: Jorge pidió armar el plan de marketing de Pallet en LinkedIn: estrategia, videos para LinkedIn, publicaciones como founder y como marca, todo para prospectar en frío. Orden: (1) quiénes somos y a quién vendemos (hecho), (2) análisis de lo que hacen otros en LinkedIn, (3) plan.
+
+**Decisiones de Jorge (1 dic):**
+- Voz de founder = **Heber**; Jorge también publica («intentamos los dos»). El perfil de LinkedIn de Jorge está VACÍO: hay que armarlo desde cero.
+- Referentes a estudiar: LinkedIn Top Voices / influencers como **Oso Trava** y **Andrés Bilbao**, y **ABC Logistics**; más marcas parecidas a Pallet.
+- Quiere **publicaciones DIARIAS con video** del founder y también en la página de Pallet.
+- Mensaje: hablar de los **dolores** de las agencias y de cómo se los quitamos y les hacemos **ganar más dinero**, no de funciones de Pallet.
+- Dolores que dio Jorge: (1) control y pérdidas de inventario, reponer piezas porque no las encuentran; (2) dejar el papel en las entregas; (3) retención de clientes por control (cliente satisfecho porque tiene todo); (4) trazabilidad: quién pidió qué, de qué almacén y de qué tarima salió, quién surtió, quién entregó, todo en la palma de la mano.
+
+Base previa: `dajo-dev/pallet/linkedin/PLAN_PUBLICIDAD.md` (pauta en pausa desde 27 nov, solo orgánico), `PAGINA_EMPRESA.md`, 27 prospectos en `pallet/prospectos/`, videos en `pallet/videos/` y `pallet/ventas/video/`.
+
+**Plan entregado (1 dic):** doc de Claude «Pallet en LinkedIn: análisis y plan diario» https://claude.ai/artifact/RSjrANQCHcXzaigHZ5YP8J (privado; pestañas Plan, Calendario, Lo que hacen otros). Arranque lunes 7 dic; Heber video L-V (serie jueves «¿Dónde quedó la tarima?»), Jorge L-Mi-V + comentarios diarios, página L-V (jueves = dato con fuente); pausa 24 dic-3 ene; meta al 15 ene: 60 contactados, 5 conversaciones, 3 demos. Jorge prospecta a los que compiten con Anónimo (Fast Brand, Almaloginter); Heber al resto. Hallazgos: «ABC Logistics» probablemente = ABC Logística (3PL Tepotzotlán, linkedin.com/company/abclogistica), SIN confirmar con Jorge; Andrés Bilbao = colombiano ex-Rappi, hoy 30X; modelo para Heber = Craig Fuller (experto de nicho diario). Fast Brand y 361° ya tienen sistema propio. Pendiente de Claude: textos y carruseles semana 1, editar videos de Heber (entrega dom 6), decisores de los 27 prospectos.
+
+**1 dic (tarde), ajustes de Jorge:** quiere humor (sketch del albañil con remisión de papelería = «Firmado por mí mismo»), notas de interés, que no se vea que urge vender, y «Hoy Pallet me sirvió para…» con casos reales de Heber. Semana de Heber: L nota, M humor, Mi «Hoy Pallet me sirvió», J «¿Dónde quedó la tarima?», V «lo mío»; Pallet solo Mi-J. Jorge propuso video con IA para volumen: los datos lo contradicen (persona a cámara +34%, auténtico +41% en LinkedIn Creative Labs; sospecha de IA = 48% menos confiable, Raptive; LinkedIn reparte menos IA genérica desde 4 jun 2026; repost con texto mediana 8 likes vs 28). Quedó: IA para producir, no avatar de Heber; prueba de humor «Sí hay» animado con IA (plastilina, ~215 créditos Higgsfield 720p, falta OK de Jorge) vs «Firmado por mí mismo» actuado por el equipo de Heber.
+
+**Google/GEO (pestaña «Google y GEO» del doc):** «control de inventarios» = 2,900/mes (Ubersuggest) pero de estudiantes/pymes → NO pautar ahí. palletapp.io: Google 1 página vieja, Bing 0; sin sitemap, robots.txt ni JSON-LD (bots sí entran, http→308). **Competidor directo: Palletto** (usepalletto.com, «Software WMS para 3PL en México», Guadalajara, portal con marca, cobro por actividad, ya hace SEO) + Pallet EE. UU. (pallet.com). Plan: Search Console + Bing (Jorge), sitemap/robots/JSON-LD/título (nosotros, publicar con OK), 6 páginas de nicho, G2 (=Capterra), ComparaSoftware, SourceForge; Google Ads prueba $8,000 MXN/mes × 8 semanas en enero.
+
+**1 dic (noche): GEO EN VIVO en palletapp.io** (OK de Jorge «haz los cambios»). 8 artículos en /articulos (fuente `pallet/landing/articulos/<slug>.json`, los arma `pallet/landing/armar_geo.py`): título «Pallet: sistema para almacenes 3PL y material POP», JSON-LD (Organization, WebSite, SoftwareApplication con precios, FAQPage de las <details>), liga «Artículos» en el pie, robots.txt, sitemap.xml (13 URL), llave IndexNow en `landing/indexnow_key.txt` (aviso enviado: 202). **armar_v3.py ahora llama a armar_geo.main(SITIO) al final**: si otra sesión publica la landing sin eso, se borran /articulos y el sitemap. Publicar: armar → copiar a landing/sitio (proyecto pallet-landing) → `npx vercel@latest deploy --prod --yes` → `python armar_geo.py landing/sitio --indexnow`. Hechos para contenido: `pallet/marketing/HECHOS_Y_REGLAS.md` (el «90% tecnología» de Tennessee NO existe; el 78% de Inbound es «servicio lo más importante al medir su almacén»). Falta: Search Console y Bing Webmaster (Jorge).
+
+**1 dic (noche): MATERIAL LISTO** (pestaña «Material listo» del doc). Publicaciones en `pallet/linkedin/publicaciones/` (semana1_7-11dic, semana2_y_cierre_14-23dic, enero_4-15ene, mensajes_prospeccion); carruseles/tarjetas/lanzamiento en `pallet/linkedin/carruseles/` (se regeneran con `_herramienta/generar.mjs`, puppeteer-core de producto/pruebas); portadas en `pallet/linkedin/perfiles/`; decisores en `pallet/prospectos/decisores_1dic.csv` (24 personas, 17 empresas). Sketch «Sí hay» en `pallet/linkedin/videos/sketch_si_hay_9x16.mp4` (Higgsfield drama-ads hands-off, claymation, 196.5 créditos; sandbox /home/user/films/pallet-si-hay). Lección: agentes que escriben un archivo enorme en una sola respuesta se traban (watchdog 600 s): pedir escritura por partes; las instrucciones de drama-ads (77k) partidas por sección en scratchpad/drama_ads. Pendiente: análisis de perfiles (Jorge no ha entrado a LinkedIn en el navegador de la app ni pasó el link de Heber).
+
+**Sketch v2 (1 dic, noche):** `pallet/linkedin/videos/sketch_si_hay_v2_9x16.mp4`, 16 s, papeles a la antigua + remate «ah no, esa era de marzo» (Jorge rechazó la v1 por lenta, sin chiste y con «el sistema dice 40»; ver [[feedback-pallet-sketches-papel]]). Total sketch 282.25 créditos de 300 autorizados. Ojo: otras sesiones gastaron Higgsfield en paralelo (~104 créditos esa noche); saldo 2,263.55.
+
+**2 dic: KIT PARA HEBER.** Jorge: «haz más videos así, hazme todo lo que necesita ya subir Heber a LinkedIn y Pallet… lo hará a través de su Instinct; pásame de manera muy palpable el plan». Instinct = asistente personal por mensajes (lee Drive; hay reportes de que actúa sin permiso) → prepara y recuerda, Heber publica (LinkedIn prohíbe automatizar). Todo en `pallet/linkedin/kit/`: `armar_kit.py` → KIT_HEBER/ + zip (45 publicaciones por día, CALENDARIO.csv, PARA_INSTINCT.md, 17 personas para Heber), `plan.mjs` → Plan_LinkedIn_Heber_y_Pallet.pdf (12 páginas 4:5), `tarjetas.mjs` (7 tarjetas), `cierre_logo.py` (sketches con cierre de logo para la página), `corregir_publicaciones.py`. 4 sketches nuevos en plastilina (firmado, fin_de_anio, ubicacion, lo_mio; tope 520 créditos). El promo de 15 s traía PALLET escrito con texto: copia con logo oficial en `videos/pallet-promo-logo`. Corregido: en prospección NO se esconde que Heber (dueño de un almacén) está detrás de Pallet. Sketches llevan «(Animación hecha con IA.)».
+
+Riesgo señalado: varios prospectos son competencia de Anónimo (Fast Brand, Almaloginter); con Heber al frente hay que cuidar el mensaje de que los datos de cada cliente están separados.
+
+Relacionado: [[pallet-app]], [[feedback-pallet-requisiciones]].
+
+- 7 dic 2026: Plan 2 (videos, pauta, Heber 30 min cada 2 semanas, página + founder) en https://claude.ai/artifact/PPQNg8UhPj1BDxqoCNeQax. Prueba de pauta 14-19 dic ($300 MXN/día), campaña completa desde 5 ene ($15,000 MXN/mes). Meta 31 ene: 300 seguidores, 25 registros, 5 demos, 1 cliente.

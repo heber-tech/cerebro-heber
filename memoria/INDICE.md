@@ -1,0 +1,30 @@
+# Índice de notas
+
+- [Costo del bot](bandeja-costo-bot.md) — ~US$87/sem; Aria en Opus 5.5
+- [WhatsApp desconectado](bandeja-whatsapp-desconectado.md) — Reconectar en /conectar
+- [Contesta: Blofis](contesta-cliente-blofis.md) — Se cayó 29 sep
+- [Contesta: Alfer](contesta-prospecto-alfer.md) — Demo contesta-alfer.vercel.app
+- [Contesta prospección oct](contesta-prospeccion-octubre.md) — 8 negocios GDL
+- [Contesta = CIERRA](contesta-nombre-dominio.md) — holacierra.com
+- [Plataforma Cierra](contesta-plataforma.md) — Multinegocio; WABA bloqueada por pago
+- [Caso Contesta y Engrana](contesta-engrana-negocio.md) — Costos, techo de 10 clientes
+- [Servicios digitales](servicios-digitales.md) — Fuente bot-saas/sitio-vivo
+- [Engrana caso](engrana-caso-negocio.md) — Etapa 1 a $95K
+- [Engrana landing](landing-sistemas-empresas.md) — engrana-chi.vercel.app; agente BETO
+- [Primero/Primia](primero-primia.md) — Competencia YC
+- [SIA](sia-chatbot-competencia.md) — Competidor de Cierra
+- [Meta Business Agent](meta-business-agent-competencia.md) — Bot gratis de Meta
+- [Referencias UI](referencias-ui-apps.md) — referencias/ui/
+- [Checa RH](checa-rh-app.md) — 21 de 23 checan; área «Home office» en vivo (7 dic), Josefina ahí sin checar
+- [Pallet](pallet-app.md) — App del socio en thesystem
+- [Videos Pallet](feedback-pallet-videos-estilo.md) — Blanco, logo oficial, ≤20 s
+- [Copy Pallet](feedback-pallet-landing-copy.md) — Dolores, poco texto, «retornos de material»
+- [Pallet LinkedIn](pallet-marketing-linkedin.md) — Founder + marca + video, en frío
+- [Sketches Pallet](feedback-pallet-sketches-papel.md) — Rápidos; el villano es el papel
+- [Límites Anthropic](anthropic-limites-gasto.md) — Llave por marca desde 1 dic; LOCAL para pruebas
+- [Guías Cierra](guias-app-motor.md) — Hub publicado 10 nov
+- [Skydropx MCP](skydropx-mcp.md) — 48 herramientas
+- Cierra: [no saturar](feedback-contesta-no-saturar.md) · [sin «fin de semana»](feedback-bot-sin-fin-de-semana.md) · [sin DAJO](feedback-cierra-sin-dajo.md) · [números inventados](feedback-simular-sin-numero-real.md) · [video recorrido](feedback-cierra-video-recorrido.md) · [panel claro](feedback-cierra-ui-claro.md)
+- [dashboards V18](feedback-estilo-dashboards.md)
+- Técnico: [secretos](feedback-secrets.md) · [pooler sin SET](feedback-supabase-pooler-sin-set.md)
+- Criterio: [objetividad](feedback-objetividad.md) · [requisiciones Pallet](feedback-pallet-requisiciones.md)

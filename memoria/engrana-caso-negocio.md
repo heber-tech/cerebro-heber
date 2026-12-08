@@ -1,0 +1,59 @@
+---
+name: engrana-caso-negocio
+description: "Caso de negocio propio de Engrana (9 sep 2026) — costos, precios anclados a mercado, cliente, equipo y plan de 6 semanas"
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: d6030355-7a03-4ab5-b74f-a134626ed50d
+  modified: 2026-09-10T02:20:47.447Z
+---
+
+Caso de negocio **solo de Engrana**, armado el 9 sep 2026 a petición de Jorge ("armemos el caso de negocio de engrana, costos, precios, clientes, necesidad del equipo, plan de acción"). Es distinto del de [[contesta-engrana-negocio]], que mezcla los dos frentes y está sesgado a Contesta.
+
+**Artifact 🧮 https://claude.ai/code/artifact/b08dff03-77ea-48e8-8adc-d828121a2d3d** · fuente `bot-saas/negocio-engrana.html`. Diseño: IBM Plex Sans + Plex Mono + Schibsted, gris con sesgo frío hacia el teal (no crema, no negro). Cada número lleva su procedencia a la vista: **medido / mercado / estimado**. Está escrito para que Jorge se lo pueda enseñar a **Heber**.
+
+**EL HALLAZGO QUE DECIDE TODO, verificado en disco:** las "11 piezas base" que promete la landing **no existen como librería reutilizable**. En `bot-saas/sistemas/` solo vive la landing vieja; las piezas están adentro de sistemas terminados (tablero de pauta, bandeja, cotizador, director), mezcladas con la lógica de DAJO. Consecuencia: la etapa 1 cuesta **100 h hoy** y costaría **~50 h** con la librería. **Se extrae del primer proyecto pagado, no se construye antes.**
+
+**Anclas de mercado (consultadas 9 sep 2026, proveedores mexicanos):** sistema acotado **$80,000-$250,000 MXN**; sistema de gestión para pyme **$120,000-$600,000**; ERP nube **$400-$2,500 por usuario/mes** más implementación **$80,000-$400,000**; cada integración (SAT, banco, pasarela, WhatsApp, ERP) **$20,000-$80,000**. Sueldos Guadalajara: junior $22-28K, semi senior $35-55K, senior $60K+ brutos; con factor 1.38 un semi senior cuesta ~$62,100/mes.
+
+**PRECIOS PROPUESTOS (suben los del 4 sep, que estaban 31% bajo el piso del mercado):** diagnóstico **$0**, **etapa 1 $95,000**, etapas siguientes $45,000-90,000, integración $25,000, **soporte $8,900/mes**. La hora de Jorge se valúa a **$400** (semi senior con carga social ÷ 176 h).
+
+**LA MEDIDA QUE IMPORTA, pesos por hora de Jorge:** Contesta $1,520 · Engrana hoy sin librería $1,215 · **Engrana con librería $2,430** · Engrana con desarrollador por obra $2,717. Sin librería y sin ayuda, **Engrana rinde menos que Contesta**; con cualquiera de las dos, casi el doble.
+
+**EQUIPO — recomendada la opción B, desarrollador POR OBRA** (~$40,000 por etapa, sin nómina): año 1 **$632,000** con 180 h de Jorge. A (Jorge solo) $436,000 con 300 h; C (planta, $62,100/mes = $558,900 al año) da $601,000 en el mejor caso y se cae a $166,000 con 5 proyectos en vez de 8. **Heber aporta clientes, no horas: empeora el cuello de botella si la B no está montada antes de su segundo prospecto.**
+
+**LO QUE SUSTITUYE EL SUELDO NO SON LOS PROYECTOS, ES EL SOPORTE.** Los $570,000 de proyectos se acaban y hay que volver a vender. El soporte recurrente al mes 12 con 6 clientes son **$53,400/mes**; al mes 24, $106,800. Hoy hay **cero contratos de soporte firmados**. Regla: el soporte va DENTRO de la propuesta, nunca opcional ni ofrecido al final.
+
+**CLIENTE — regla de calificación en una línea:** si lo que hoy pierde recapturando no paga el proyecto en menos de 12 meses, no es cliente. Eso son **4 personas capturando 1 h al día** (o 3 personas hora y media). Sí: 10-80 personas, proceso en Excel+WhatsApp, decide el dueño. No: menos de 8 personas, ERP que sí usan, comité, "queremos digitalizarnos" sin dolor. Canales: red de Heber, proveedores de DAJO, clientes de Contesta.
+
+**COMPETENCIA — [[primero-primia]]:** primero.com levantó **12 MDD** en agosto 2026 (Y Combinator, 8VC) para vender esto a empresas grandes de LatAm. Valida el mercado y marca el hueco: **ellos parten de que ya tienes sistemas que conectar; el cliente de Engrana no tiene ninguno.**
+
+**PLAN DE 6 SEMANAS:** sem 1 mover el alfiler y mandar la landing a Heber + cerrar precio y qué aporta cada quien; sem 2 tres diagnósticos agendados y la plantilla de diagnóstico; sem 3 dos desarrolladores por obra entrevistados **antes** de vender; sem 4-8 etapa 1 del primer cliente **extrayendo la librería de ahí**.
+
+**DECISIONES ABIERTAS:** (1) el precio de $95,000; (2) si Heber cobra comisión por cliente o es socio del negocio completo (el documento no propone números de sociedad a propósito, no hay información); (3) si la landing publica "desde $95,000" para filtrar.
+
+Relacionados: [[landing-sistemas-empresas]], [[contesta-engrana-negocio]], [[servicios-digitales]], [[user-jorge]]
+
+**19 sep 2026 — ACTUALIZADO Y CON PLAN DE UTILIDAD.** Dos entregas del mismo día:
+
+**(1) El caso se actualizó al 19 sep** (artifact 🧮 https://claude.ai/artifact/NoVzuSfy7jo8Czw3KKDi8c, versión 2; fuente `bot-saas/negocio-engrana.html`, parche `parches/negocio_engrana_19sep.py`, respaldo `_bak_negocio-engrana_20260919.html`). Sección **00 "Qué cambió en estos diez días"** (landing viva en Vercel desde el 12, Beto desde el 17, video de 42 s, cero piezas de librería todavía) y sección **08b: el primer prospecto real**, la empresa de logística de ~30 personas que pidió la app de RH ([[checa-rh-app]]) — pasa la regla de calificación salvo en "quién decide", y antes de cotizar faltan tres datos que solo ellos tienen. Gotcha: ese documento NO tiene clase `.nota`; los bloques destacados son `.hallazgo`.
+
+**(2) Plan de los $100K, artifact 🏁 https://claude.ai/artifact/S9GUtjmG3KfF6LaaanACc6** (fuente `bot-saas/plan-100k-engrana.html`, generador `parches/construye_plan100k_engrana.py` que calcula el modelo y dibuja la gráfica SVG; reusa el `<head>` y el CSS del caso). Equivalente al `plan-100k` de Contesta (🎯 FmMkXK5gvNjk331RJAPSVF), misma estructura por acuerdo entre las dos sesiones. **La aritmética:** utilidad por etapa con desarrollador por obra **$53,800** (95,000 − 40,000 − 1,200), margen de un soporte **$5,900** (8,900 − 3,000 estimado de que lo opere el dev, 66%). **La meta cae en el mes 11 con 8 soportes corriendo** vendiendo una etapa al mes desde el mes 3; **sin vender nada nuevo hacen falta 17 soportes**, y ese es el número que sustituye la consultoría. **El cuello son las horas:** 1 etapa + 8 soportes = 34 h/mes si el dev opera el soporte, 46 h si lo opera Jorge (ya no cabe), 24 h con la librería extraída. Cinco fases con puerta (no arranca por calendario sino porque la anterior cumplió su número); la fase 0 es cerrar precio y reparto con Heber, abierta desde el 9 sep. Supuesto más frágil y marcado como tal: los $3,000 de servir un soporte.
+
+**19 sep 2026 — ESTUDIO DE MERCADO Y DE COSTOS, antes del plan** (Jorge: *"antes del plan necesito entender los costos, y si todo lo que decimos que hacemos es real... quiénes pueden pagarlo, cómo llegamos a ellas, cuánto cuesta un ERP, cómo funcionan las implementaciones... la IA me costará depende de cómo lo usen, y algunas requerirán hardware"*). Artifact 🔎 **https://claude.ai/artifact/XBYRoZTuG5HzgwkXLR9bmo** · fuente `bot-saas/realidad-engrana.html`, generador `parches/construye_realidad_engrana.py`, verificador reusable `parches/ver_doc.mjs`.
+
+**Mercado (INEGI, Censos Económicos 2024):** 5,451,113 unidades económicas en México; pequeñas 11-50 = 3.7% (~201,000), medianas 51-250 = 0.7% (~38,000). Jalisco: 365,421 privadas, 94.2% micro y 0.2% grandes → **~20,000 en el rango**. Pero "puede pagar" no es tamaño: son 4 personas × 1 h/día × $125/h = $132,000 al año de recaptura (3 personas × 1.5 h a $90 = $106,920 es el piso apretado; 2 personas a $90 = $47,520 NO alcanza).
+
+**ERP, precios públicos MX (19 sep 2026):** tres ligas — herramienta contable Bind/Aspel/Contpaqi $570-1,500/mes; ERP de nube $400-2,500 por usuario/mes + implementación $10,000-50,000 (hasta $200,000); ERP de empresa SAP B1 $99-139 USD por usuario/mes + **implementación arriba de $250,000** (Dynamics/SAP grandes $200,000-1,500,000). **Implementaciones:** 3-9 meses en pyme, **70% no alcanza sus objetivos (Gartner)**, 61% se pasa de plazo (desvío 30%), 52% de presupuesto (24%); causas: gestión del cambio 38%, datos sucios 27%, alcance mal definido 21%. Ese 70% es el mejor argumento de venta y no se está usando.
+
+**COSTO DE LA IA, por uso (precios API 19 sep, TC 18.5):** Opus $5/$25 por millón, Sonnet $2/$10, Haiku $1/$5. Por operación con Sonnet: leer orden PDF **$0.18**, WhatsApp revuelto $0.14, **contestar una pregunta $0.39** (el doble: lo que dispara el costo son las preguntas, no los documentos), revisar contra 12 reglas $0.26. Al mes: 2,000 operaciones (caso típico 30-80 personas) = **$383 = 4.3% del soporte**; 10,000 = $1,915 = 21.5%. **Recomendación: la llave de IA es del cliente**, como el hosting (encaja con "corre en tus cuentas"); alternativa B tope incluido; C sin tope se descarta.
+
+**Hardware: Engrana NO lo vende** (garantías, inventario, cero margen). El cliente lo compra y nosotros integramos, cobrando el trabajo. Anclas: checador básico $1,100-4,000, terminal de empresa hasta $10,000, instalación de 150 personas en 2 sitios $25,000-45,000 + $300-600/mes. Antes de cotizar una integración: **marca y modelo** (si no exporta, puede ser imposible).
+
+**AUDITORÍA DE HONESTIDAD (lo más importante):** de lo que promete la landing, verificado en disco — leer fotos y sacar datos **corre en producción** (prueba de Contesta, medido); avisos automáticos **corren todos los días** (tablero y director); contestar preguntas **existe pero sobre catálogo**, no sobre la operación de una empresa; **leer una orden de compra y revisarla contra reglas NUNCA se ha construido** (la demo de la página es simulación en JS y lo dice); **la demo de Checa tiene CERO llamadas a la IA** (es maqueta); **cero piezas empaquetadas**. Consecuencia para el plan: el primer proyecto se cotiza con **100 horas, no 50**, y no se prometen plazos apoyados en piezas que no existen.
+
+**19 sep 2026 — CORRIDA COMPLETA Y PRESENTACIÓN PARA HEBER.** Jorge: *"genera toda la corrida de costos, gastos, y el plan a meses vs precios, mercado, rango ideal, utilidad, y ponlo en una PPT sencilla que podamos revisar Heber y yo"*. Entregado `bot-saas/ppt-engrana/Engrana_corrida_19sep2026.pptx` (13 diapositivas), generado con `ppt-engrana/arma.js` (pptxgenjs instalado local en esa carpeta) que **lee `bot-saas/corrida_engrana.json`**, producido por `parches/corrida_engrana.py`: ninguna cifra está escrita a mano en el deck.
+
+**Los cuatro escenarios (12 meses, precios del 9 sep):** **A Jorge solo** ingreso $540,200 / utilidad $525,200 pero pide 33-47 h/mes contra las 30 que tiene → imposible. **B con dev por obra, una etapa al mes** $1,350,500 / $793,300, meta en el mes 11, pero **rebasa las 30 h en el mes 4** (30 h por etapa + 0.5 h por cliente de soporte). **C cada 2 meses** $697,500 / $406,300, cabe (15-20 h) pero la meta se va al mes 19. **D RECOMENDADO = C con acelerador**: cada 2 meses hasta que exista la librería (mes 9) y de ahí mensual con la etapa a 20 h; $905,300 / **$525,700 a 12 meses**, 6 clientes en soporte al mes 12, **meta en el mes 14** y **nunca pasa de 29 h/mes en 24 meses**. Margen por línea: etapa 57% ($53,800), soporte 66% ($5,900).
+
+**Gotchas del entorno para la próxima PPT:** pptxgenjs NO está global (instalar en la carpeta del deck); **no hay LibreOffice en esta máquina**, así que `soffice.py` truena (`socket.AF_UNIX`) y **no se pueden renderizar las diapositivas para revisarlas a ojo** — la QA que sí corre es `validate.py` (pasó), `markitdown` para el contenido y un chequeo de geometría con python-pptx (cajas fuera del lienzo y desbordamiento por caracteres/pulgada²). Dos defectos cazados así: un subtítulo hablaba de barras en una gráfica de solo líneas, y el escenario A decía "llega a la meta en el mes 6" sin la advertencia de que no cabe en horas.
