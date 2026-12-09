@@ -11,3 +11,13 @@ Una nota por fecha: qué se decidió y por qué.
 - Dueños (Heber): Heber dirige la empresa; la única socia es su esposa, María José. La persona con la que empezó ya no es socia.
 - **Regla de Heber: nunca se mencionan el nombre anterior de la empresa ni a la persona que fue su socia.** Ni en material, ni en mensajes, ni en notas. Por eso aquí no se escribe ninguno de los dos.
 - La «Majo» de las notas de Checa RH (María José Alfaro Martínez) es María José, esposa y socia de Heber. Solo estaba haciendo pruebas con el checador; Checa RH le corresponde 100% a Josefina.
+- Servicios de Anónimo (Heber), lista completa:
+  - Almacenaje de material POP y promocional.
+  - Envíos: choferes propios y paquetería.
+  - Montaje y desmontaje.
+  - Activaciones, eventos y promotoría (personal subcontratado).
+  - Armado de kits y maquila.
+  - Mantenimiento de materiales, en sus almacenes y en sitio, incluidos cambios de imagen (gráficos, pintura, etc.).
+  - Algo de diseño.
+  - Imprenta y producción publicitaria: no es propia, la subcontratan y la ofrecen a sus clientes.
+  - Mobiliario: propias solo las barras; lo demás se ofrece y se subcontrata.
