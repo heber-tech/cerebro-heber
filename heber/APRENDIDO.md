@@ -39,4 +39,6 @@ Una nota por fecha: qué se decidió y por qué.
 - Cómo cobra Anónimo (Heber): dos esquemas.
   - Iguala: algunos clientes pagan una iguala que incluye ciertos servicios ilimitados.
   - Por servicio: ejemplos de precio: almacenaje $599 por tarima/posición; flete local en GDL o CDMX, unidad de hasta 1.5 t, $1,950. Activaciones y eventos se cotizan cada uno porque dependen de muchas cosas.
-  - Falta confirmar: si los $599 son al mes, si los precios llevan IVA aparte, y qué clientes van por iguala.
+  - Confirmado: $599 es por tarima al mes. Todos los precios son más IVA.
+  - Fee o markup de agencia del 10% adicional: a algunas empresas se les cobra también sobre servicios; no aplica con todas, porque unas lo aceptan y otras están completamente en contra.
+  - Iguala: solo Brown-Forman, y no toda la compañía: la mitad de sus cuentas van por iguala; la otra mitad se cobra al corte por servicio.
