@@ -26,3 +26,8 @@ Una nota por fecha: qué se decidió y por qué.
 - Rentabilidad por servicio (Heber):
   - Lo que más deja: entregas y montajes, desmontajes y activaciones. Se cobran bien y normalmente no son complejos. Camionetas y gente ya están (costo fijo: trabajen o no, cuestan), así que cada servicio extra aprovecha lo que ya se paga.
   - Almacenaje: es buen servicio, pero los almacenes son muy grandes y no están a su capacidad máxima, así que lo que se cobra por almacenaje queda «muy tablas» contra lo que cuestan. Llenar el espacio es lo que lo volvería negocio.
+- Dolores de cabeza (Heber):
+  - Almacenaje era el peor; con Pallet se ha vuelto mucho más sencillo, controlable y claro. Queda un área de oportunidad en inventarios: **los conteos todavía son de alguna forma manuales**.
+  - Compras grandes y pagos a terceros: de repente piden compras muy costosas y hay que desembolsar mucho capital. Cuidan mucho el flujo de efectivo para tener con qué operar.
+  - Eventos con montaje de algo fabricado a la medida (stand custom sobre diseño): siempre salen detalles (vinil que se despega, pintura maltratada, retoques). Han ido mejorando.
+- Bloque 1 del cuestionario (el negocio) terminado el 9 dic.
