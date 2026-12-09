@@ -31,3 +31,4 @@ Una nota por fecha: qué se decidió y por qué.
   - Compras grandes y pagos a terceros: de repente piden compras muy costosas y hay que desembolsar mucho capital. Cuidan mucho el flujo de efectivo para tener con qué operar.
   - Eventos con montaje de algo fabricado a la medida (stand custom sobre diseño): siempre salen detalles (vinil que se despega, pintura maltratada, retoques). Han ido mejorando.
 - Bloque 1 del cuestionario (el negocio) terminado el 9 dic.
+- Clientes (Heber): 8-9 clientes activos. Los 3 más grandes: Brown-Forman Tequila México, Campari y Arca Continental. (Arca Continental no aparece en las notas de Pallet ni en la lista de palletapp.io; falta saber si opera en thesystem.)
