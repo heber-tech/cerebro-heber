@@ -34,3 +34,4 @@ Una nota por fecha: qué se decidió y por qué.
 - Clientes (Heber): 8-9 clientes activos. Los 3 más grandes: Brown-Forman Tequila México, Campari y Arca Continental. (Arca Continental no aparece en las notas de Pallet ni en la lista de palletapp.io; falta saber si opera en thesystem.)
 - Concentración (Heber): Brown-Forman es el cliente más grande y representa **más del 50% de los ingresos** de Anónimo. Riesgo alto si se va o recorta.
 - Arca Continental (Heber): por ahora solo eventos y activaciones; no tiene almacén ni opera en thesystem.
+- Heber tiene claro el riesgo de depender de Brown-Forman y dice que ya está «poniendo manos a la obra» para bajarlo. Falta saber qué está haciendo en concreto.
