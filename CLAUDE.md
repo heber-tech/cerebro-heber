@@ -12,10 +12,11 @@ Esta carpeta es lo que Jorge y su Claude han aprendido de Pallet, Cierra y Engra
 
 1. Antes de cualquier trabajo lee `memoria/INDICE.md`: una línea por tema. Luego abre solo los archivos de `memoria/` que toquen tu tarea. No los leas todos: `pallet-app.md`, `contesta-plataforma.md` y `servicios-digitales.md` son muy largos; búscales adentro por palabra antes de leerlos completos.
 2. Las notas son bitácoras por fecha. Cuando dos entradas se contradicen, manda la más reciente. Lo último de Pallet día por día está en `documentos/pallet/` (un archivo por fecha).
-3. `documentos/cierra/` y `documentos/engrana/` traen los documentos de trabajo: plataforma, marca, estrategia, competencia, guiones y material del bot.
-4. Las rutas que empiezan con `C:\Users\Monta\...`, `G:\Mi unidad\...` o `dajo-dev\...` son de la compu de Jorge: aquí no existen. Si una nota manda a un archivo de esas rutas, dile a Heber que eso vive con Jorge y sigue con lo que sí hay aquí.
-5. Donde una nota dice `[correo omitido]`, `[teléfono omitido]` u `[oculto]`, el dato se quitó a propósito. No lo adivines: pídeselo a Heber o a Jorge.
-6. Esta carpeta es de solo lectura: se vuelve a armar desde lo de Jorge y lo que cambies aquí se pierde. Lo nuevo que aprendas con Heber guárdalo en `heber/APRENDIDO.md` (una nota por fecha: qué se decidió y por qué). Esa carpeta no se pisa.
+3. El plan de marketing de Pallet está en `documentos/pallet/marketing/`: `plan2_Videos_pauta_7dic.md` es el vigente (videos, pauta en LinkedIn, qué le toca a Heber); los `plan1_*` son el plan del 1 dic (plan, calendario, material listo, lo que hacen otros, Google y buscadores con IA) y `plan0_*` es el plan de publicidad del 26 nov. Si se contradicen, manda el más reciente. La bitácora está en `memoria/pallet-marketing-linkedin.md`. Los videos, carruseles y publicaciones ya hechos no vienen aquí: viven en la compu de Jorge.
+4. `documentos/cierra/` y `documentos/engrana/` traen los documentos de trabajo: plataforma, marca, estrategia, competencia, guiones y material del bot.
+5. Las rutas que empiezan con `C:\Users\Monta\...`, `G:\Mi unidad\...` o `dajo-dev\...` son de la compu de Jorge: aquí no existen. Si una nota manda a un archivo de esas rutas, dile a Heber que eso vive con Jorge y sigue con lo que sí hay aquí.
+6. Donde una nota dice `[correo omitido]`, `[teléfono omitido]` u `[oculto]`, el dato se quitó a propósito. No lo adivines: pídeselo a Heber o a Jorge.
+7. Esta carpeta es de solo lectura: se vuelve a armar desde lo de Jorge y lo que cambies aquí se pierde. Lo nuevo que aprendas con Heber guárdalo en `heber/APRENDIDO.md` (una nota por fecha: qué se decidió y por qué). Esa carpeta no se pisa.
 
 ## Reglas que no se rompen
 
