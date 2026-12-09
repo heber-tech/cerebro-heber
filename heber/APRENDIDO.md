@@ -10,3 +10,4 @@ Una nota por fecha: qué se decidió y por qué.
 - Historia (Heber): la agencia tiene ~15 años y 5 meses (arrancó por mediados de 2011). Antes tenía otro nombre; se llama Anónimo desde 2021 (~5 años). Heber empezó desde la prepa con otra persona, haciendo sobre todo activaciones BTL; poco a poco desarrolló la parte logística. Hoy a lo que hacen le llaman «logística publicitaria».
 - Dueños (Heber): Heber dirige la empresa; la única socia es su esposa, María José. La persona con la que empezó ya no es socia.
 - **Regla de Heber: nunca se mencionan el nombre anterior de la empresa ni a la persona que fue su socia.** Ni en material, ni en mensajes, ni en notas. Por eso aquí no se escribe ninguno de los dos.
+- La «Majo» de las notas de Checa RH (María José Alfaro Martínez) es María José, esposa y socia de Heber. Solo estaba haciendo pruebas con el checador; Checa RH le corresponde 100% a Josefina.
