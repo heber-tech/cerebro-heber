@@ -22,3 +22,4 @@ Una nota por fecha: qué se decidió y por qué.
   - Imprenta y producción publicitaria: no es propia, la subcontratan y la ofrecen a sus clientes.
   - Mobiliario: propias solo las barras; lo demás se ofrece y se subcontrata.
 - Propuesta de valor (Heber): Anónimo busca ser un **socio integral** de los equipos de marketing y trade marketing: resolver prácticamente cualquier necesidad, además de sus servicios. Incluye pagos a terceros y compras de cualquier tipo (premios, promocionales, catering y botanas para eventos, etc.). Esos equipos tienen mucho ese tipo de necesidades.
+- Cobro de compras y pagos a terceros (Heber): llevan un fee de agencia, casi siempre de alrededor del 10%.
