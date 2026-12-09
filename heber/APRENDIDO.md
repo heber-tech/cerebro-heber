@@ -23,3 +23,6 @@ Una nota por fecha: qué se decidió y por qué.
   - Mobiliario: propias solo las barras; lo demás se ofrece y se subcontrata.
 - Propuesta de valor (Heber): Anónimo busca ser un **socio integral** de los equipos de marketing y trade marketing: resolver prácticamente cualquier necesidad, además de sus servicios. Incluye pagos a terceros y compras de cualquier tipo (premios, promocionales, catering y botanas para eventos, etc.). Esos equipos tienen mucho ese tipo de necesidades.
 - Cobro de compras y pagos a terceros (Heber): llevan un fee de agencia, casi siempre de alrededor del 10%.
+- Rentabilidad por servicio (Heber):
+  - Lo que más deja: entregas y montajes, desmontajes y activaciones. Se cobran bien y normalmente no son complejos. Camionetas y gente ya están (costo fijo: trabajen o no, cuestan), así que cada servicio extra aprovecha lo que ya se paga.
+  - Almacenaje: es buen servicio, pero los almacenes son muy grandes y no están a su capacidad máxima, así que lo que se cobra por almacenaje queda «muy tablas» contra lo que cuestan. Llenar el espacio es lo que lo volvería negocio.
