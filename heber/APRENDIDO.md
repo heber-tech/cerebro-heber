@@ -36,3 +36,7 @@ Una nota por fecha: qué se decidió y por qué.
 - Arca Continental (Heber): por ahora solo eventos y activaciones; no tiene almacén ni opera en thesystem.
 - Heber tiene claro el riesgo de depender de Brown-Forman y dice que ya está «poniendo manos a la obra» para bajarlo. Falta saber qué está haciendo en concreto.
 - Hace un año Brown-Forman era casi el 100% de los ingresos; hoy es algo más del 50%. Durante 2026 Heber ha buscado más marcas para diversificar. Campari y Arca Continental empezaron fuerte en 2026.
+- Cómo cobra Anónimo (Heber): dos esquemas.
+  - Iguala: algunos clientes pagan una iguala que incluye ciertos servicios ilimitados.
+  - Por servicio: ejemplos de precio: almacenaje $599 por tarima/posición; flete local en GDL o CDMX, unidad de hasta 1.5 t, $1,950. Activaciones y eventos se cotizan cada uno porque dependen de muchas cosas.
+  - Falta confirmar: si los $599 son al mes, si los precios llevan IVA aparte, y qué clientes van por iguala.
