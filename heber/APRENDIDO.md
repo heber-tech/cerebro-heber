@@ -43,3 +43,7 @@ Una nota por fecha: qué se decidió y por qué.
   - Fee o markup de agencia del 10% adicional: a algunas empresas se les cobra también sobre servicios; no aplica con todas, porque unas lo aceptan y otras están completamente en contra.
   - Iguala: solo Brown-Forman, y no toda la compañía: la mitad de sus cuentas van por iguala; la otra mitad se cobra al corte por servicio.
 - Lo que más reclaman los clientes (Heber): (1) inventarios que no cuadran; (2) entregas que no llegan a tiempo; (3) retrasos en pagos a terceros o en entregar servicios por falta de flujo. Coincide con los dolores de cabeza del bloque 1: conteos manuales y compras grandes que se comen el capital.
+
+## 11 dic 2026
+- Riesgo y prospección (Heber): siente que cualquier cliente puede irse en cualquier momento, así que trabaja en mejorar para retenerlos. A la par están captando nuevos clientes y cuentas, pero aún nada seguro: siguen presentando y explorando oportunidades.
+- Bloque 2 del cuestionario (clientes) terminado.
