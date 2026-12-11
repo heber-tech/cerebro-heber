@@ -48,3 +48,4 @@ Una nota por fecha: qué se decidió y por qué.
 - Riesgo y prospección (Heber): siente que cualquier cliente puede irse en cualquier momento, así que trabaja en mejorar para retenerlos. A la par están captando nuevos clientes y cuentas, pero aún nada seguro: siguen presentando y explorando oportunidades.
 - Bloque 2 del cuestionario (clientes) terminado.
 - Facturación (Heber): promedio de $2M a $3M MXN al mes (falta confirmar si es con o sin IVA).
+- Gastos más grandes (Heber): bodega, personal e impuestos.
