@@ -66,3 +66,17 @@ Las respuestas se guardan en `heber/APRENDIDO.md` con fecha.
 28. ¿Qué es lo más urgente que hay que resolver este mes?
 29. ¿Qué no quieres que se toque o se cambie?
 30. ¿Qué datos de Anónimo se pueden usar en material de venta de Pallet y cuáles no?
+
+## 8. Al final: sacar el costo promedio por pedido y por flete
+
+Lo hacemos juntos con estos datos (aproximados al mes sirven):
+
+31. ¿Cuánto pagas en nómina de choferes?
+32. ¿Cuánto pagas en nómina de almacén (almacenistas y jefes de almacén)?
+33. ¿Cuántas camionetas tienes y cuánto te cuesta cada una al mes? (gasolina, casetas, mantenimiento, seguro, y pago o renta si tienen)
+34. ¿Cuánto gastas en paquetería (Tres Guerras y otras)?
+35. ¿Cuánto gastas en empaque y material (cajas, playo, tarimas, etiquetas)?
+36. ¿Cuántos fletes con camioneta propia salen al mes, y cuántos van por paquetería?
+37. ¿Qué parte de la renta de bodega y de la oficina le cargamos a los envíos? (si no sabes, la repartimos juntos)
+
+Los pedidos al mes ya los saca Pallet (~450).

@@ -50,3 +50,4 @@ Una nota por fecha: qué se decidió y por qué.
 - Facturación (Heber): promedio de $2M a $3M MXN al mes. Con IVA incluido (sin IVA serían ~$1.72M a $2.59M).
 - Gastos más grandes (Heber): bodega, personal e impuestos.
 - Costo por pedido/envío/flete (Heber): no lo tiene 100% claro. Pendiente: calcularlo juntos con nómina operativa, costos de camionetas, paquetería, empaque y los pedidos que registra Pallet (~450 al mes).
+- Heber pidió sumar al cuestionario las preguntas para sacar el costo promedio por pedido y por flete al final: quedaron como bloque 8 (preguntas 31 a 37) en `heber/CUESTIONARIO_ANONIMO.md`.
