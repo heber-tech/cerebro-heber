@@ -49,3 +49,4 @@ Una nota por fecha: qué se decidió y por qué.
 - Bloque 2 del cuestionario (clientes) terminado.
 - Facturación (Heber): promedio de $2M a $3M MXN al mes. Heber dice que son «netos» (falta aclarar si neto = ya con IVA o sin IVA).
 - Gastos más grandes (Heber): bodega, personal e impuestos.
+- Costo por pedido/envío/flete (Heber): no lo tiene 100% claro. Pendiente: calcularlo juntos con nómina operativa, costos de camionetas, paquetería, empaque y los pedidos que registra Pallet (~450 al mes).
