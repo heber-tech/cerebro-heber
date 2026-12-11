@@ -47,6 +47,6 @@ Una nota por fecha: qué se decidió y por qué.
 ## 11 dic 2026
 - Riesgo y prospección (Heber): siente que cualquier cliente puede irse en cualquier momento, así que trabaja en mejorar para retenerlos. A la par están captando nuevos clientes y cuentas, pero aún nada seguro: siguen presentando y explorando oportunidades.
 - Bloque 2 del cuestionario (clientes) terminado.
-- Facturación (Heber): promedio de $2M a $3M MXN al mes. Heber dice que son «netos» (falta aclarar si neto = ya con IVA o sin IVA).
+- Facturación (Heber): promedio de $2M a $3M MXN al mes. Con IVA incluido (sin IVA serían ~$1.72M a $2.59M).
 - Gastos más grandes (Heber): bodega, personal e impuestos.
 - Costo por pedido/envío/flete (Heber): no lo tiene 100% claro. Pendiente: calcularlo juntos con nómina operativa, costos de camionetas, paquetería, empaque y los pedidos que registra Pallet (~450 al mes).
