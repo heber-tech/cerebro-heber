@@ -51,3 +51,5 @@ Una nota por fecha: qué se decidió y por qué.
 - Gastos más grandes (Heber): bodega, personal e impuestos.
 - Costo por pedido/envío/flete (Heber): no lo tiene 100% claro. Pendiente: calcularlo juntos con nómina operativa, costos de camionetas, paquetería, empaque y los pedidos que registra Pallet (~450 al mes).
 - Heber pidió sumar al cuestionario las preguntas para sacar el costo promedio por pedido y por flete al final: quedaron como bloque 8 (preguntas 31 a 37) en `heber/CUESTIONARIO_ANONIMO.md`.
+- Número que revisa (Heber): sobre todo la facturación. Si no hay dinero en el banco, con lo facturado siente que el dinero viene en camino y empieza a planear. Observación mía: facturado no es cobrado; con los problemas de flujo, convendría ver también cuánto le deben y en cuántos días le pagan (pendiente de platicar).
+- Bloque 3 del cuestionario (números) terminado.
